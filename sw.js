@@ -2,11 +2,11 @@ const CACHE_NAME = 'ceo-v1';
 const urlsToCache = [
   '/',
   '/index.html',
-  '/hmv-luis-arturo-munguia/styles.css',
-  '/hmv-luis-arturo-munguia/app.js',
-  '/hmv-luis-arturo-munguia/assets/logo.png',
-  '/hmv-luis-arturo-munguia/assets/logo-192x192.png',
-  '/hmv-luis-arturo-munguia/assets/logo-512x512.png'
+  '/hmv-francisco-javier-munguia-valdes/styles.css',
+  '/hmv-francisco-javier-munguia-valdes/app.js',
+  '/hmv-francisco-javier-munguia-valdes/assets/logo.png',
+  '/hmv-francisco-javier-munguia-valdes/assets/logo-192x192.png',
+  '/hmv-francisco-javier-munguia-valdes/assets/logo-512x512.png'
 ];
 
 self.addEventListener('install', (event) => {

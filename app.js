@@ -8,7 +8,7 @@ function compartir() {
 
 function compartirEnRedSocial(red) {
     const url = encodeURIComponent(window.location.href);
-    const txt = encodeURIComponent('Conecta con Luis Arturo Munguía Valdés, CEO de HMV Soluciones');
+    const txt = encodeURIComponent('Conecta con Francisco Javier Munguía Valdés, CFO de HMV Soluciones');
     const urls = {
         facebook:  `https://www.facebook.com/sharer/sharer.php?u=${url}`,
         linkedin:  `https://www.linkedin.com/sharing/share-offsite/?url=${url}`,
@@ -23,8 +23,8 @@ function compartirEnRedSocial(red) {
 function compartirPorCorreo() {
     const url = window.location.href;
     window.location.href =
-        `mailto:?subject=Tarjeta de Contacto — CEO HMV Soluciones` +
-        `&body=Hola, te comparto la tarjeta digital de Luis Arturo Munguía Valdés, CEO de HMV Soluciones:%0A${url}`;
+        `mailto:?subject=Tarjeta de Contacto — CFO HMV Soluciones` +
+        `&body=Hola, te comparto la tarjeta digital de Francisco Javier Munguía Valdés, CFO de HMV Soluciones:%0A${url}`;
     return false;
 }
 
@@ -56,12 +56,12 @@ function guardarContacto() {
     const vcard = [
         'BEGIN:VCARD',
         'VERSION:3.0',
-        'FN:Luis Arturo Munguía Valdés',
-        'N:Munguía Valdés;Luis Arturo;;;',
-        'TITLE:C E O',
+        'FN:Francisco Javier Munguía Valdés',
+        'N:Munguía Valdés;Francisco Javier;;;',
+        'TITLE:C F O',
         'ORG:HMV Soluciones',
-        'TEL;TYPE=CELL,VOICE:+525519166477',
-        'EMAIL;TYPE=WORK:luis.munguia@hmvsoluciones.com',
+        'TEL;TYPE=CELL,VOICE:5518172592',
+        'EMAIL;TYPE=WORK:javier.munguia@hmvsoluciones.com',
         'EMAIL;TYPE=WORK:hmv.soluciones@gmail.com',
         'URL:https://hmvsoluciones.com',
         'ADR;TYPE=WORK:;;CDMX;Michoacán;;Mexico',
@@ -72,7 +72,7 @@ function guardarContacto() {
     const blob = new Blob([vcard], { type: 'text/vcard' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = 'Luis_Arturo_Munguia_CEO_HMV.vcf';
+    a.download = 'Francisco_Javier_Munguia_CFO_HMV.vcf';
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
